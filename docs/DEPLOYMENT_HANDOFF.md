@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-11-30).** Deploy and operations are now documented in [`infra/OPERATIONS.md`](https://github.com/GorMatikyan/matikyan-website-service/blob/main/infra/OPERATIONS.md) (matikyan-website-service) and the project package in [business-workspace/projects/matikyan](https://github.com/GorMatikyan/business-workspace/tree/main/projects/matikyan). The local paths and branch notes below date from July 2026. This file is kept only as history; do not rely on it.
+
 # Matikyan Clinic Deployment Handoff
 
 Last updated: 2026-07-27

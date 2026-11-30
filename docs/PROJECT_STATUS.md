@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-11-30).** Current status is kept in [business-workspace/projects/matikyan/development/status.md](https://github.com/GorMatikyan/business-workspace/blob/main/projects/matikyan/development/status.md) and the task list in `tasks.md` next to it. This file is kept only as history; do not rely on it.
+
 # Completed
 - Technical SEO
 - Performance improvements
